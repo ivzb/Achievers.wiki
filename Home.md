@@ -8,7 +8,7 @@
 
 ## Achievements
 
-### Evidence
+## Evidence
 **Evidence** could be reviewed inside a specific **Achievement**
 User may choose between LinearLayout and CardView layout.
 CardView layout has better UX as user might interact with each **Evidence**.
