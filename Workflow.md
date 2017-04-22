@@ -1,4 +1,4 @@
-# Achievers application workflow
+# Achievers application hierarchy
 
 * Categories
 * * Achievements
